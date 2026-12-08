@@ -1,7 +1,7 @@
 ## Quote
 
 <!-- QUOTE_START -->
-> It’s not whether you get knocked down, it’s whether you get up.
+> If you are working on something exciting, it will keep you motivated.
 
-_Last updated: 2026-12-08 07:25 UTC_
+_Last updated: 2026-12-08 19:39 UTC_
 <!-- QUOTE_END -->
