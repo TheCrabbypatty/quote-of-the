@@ -1,7 +1,7 @@
 ## Quote
 
 <!-- QUOTE_START -->
-> Success is the sum of small efforts repeated day in and day out.
+> It’s not whether you get knocked down, it’s whether you get up.
 
-_Last updated: 2026-12-17 16:28 UTC_
+_Last updated: 2026-12-17 20:41 UTC_
 <!-- QUOTE_END -->
