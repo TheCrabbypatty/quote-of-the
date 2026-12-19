@@ -1,7 +1,7 @@
 ## Quote
 
 <!-- QUOTE_START -->
-> Don’t let yesterday take up too much of today.
+> If you are working on something exciting, it will keep you motivated.
 
-_Last updated: 2026-12-19 07:44 UTC_
+_Last updated: 2026-12-19 13:36 UTC_
 <!-- QUOTE_END -->
