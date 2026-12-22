@@ -1,7 +1,7 @@
 ## Quote
 
 <!-- QUOTE_START -->
-> Success is the sum of small efforts repeated day in and day out.
+> The best way to get started is to quit talking and begin doing.
 
-_Last updated: 2026-12-21 21:49 UTC_
+_Last updated: 2026-12-22 02:54 UTC_
 <!-- QUOTE_END -->
