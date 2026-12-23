@@ -1,7 +1,7 @@
 ## Quote
 
 <!-- QUOTE_START -->
-> Don’t let yesterday take up too much of today.
+> It’s not whether you get knocked down, it’s whether you get up.
 
-_Last updated: 2026-12-22 21:55 UTC_
+_Last updated: 2026-12-23 01:51 UTC_
 <!-- QUOTE_END -->
