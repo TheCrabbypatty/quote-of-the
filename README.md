@@ -1,7 +1,7 @@
 ## Quote
 
 <!-- QUOTE_START -->
-> The best way to get started is to quit talking and begin doing.
+> It’s not whether you get knocked down, it’s whether you get up.
 
-_Last updated: 2026-12-24 14:27 UTC_
+_Last updated: 2026-12-24 20:06 UTC_
 <!-- QUOTE_END -->
