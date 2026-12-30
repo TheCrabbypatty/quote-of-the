@@ -1,7 +1,7 @@
 ## Quote
 
 <!-- QUOTE_START -->
-> Don’t let yesterday take up too much of today.
+> Success is the sum of small efforts repeated day in and day out.
 
-_Last updated: 2026-12-30 17:15 UTC_
+_Last updated: 2026-12-30 22:47 UTC_
 <!-- QUOTE_END -->
