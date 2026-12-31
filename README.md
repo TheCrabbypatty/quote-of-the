@@ -1,7 +1,7 @@
 ## Quote
 
 <!-- QUOTE_START -->
-> Success is the sum of small efforts repeated day in and day out.
+> If you are working on something exciting, it will keep you motivated.
 
-_Last updated: 2026-12-30 22:47 UTC_
+_Last updated: 2026-12-31 03:07 UTC_
 <!-- QUOTE_END -->
